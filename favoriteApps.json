@@ -1,0 +1,47 @@
+[
+  {
+    "id": "APP-001",
+    "name": "Spotify",
+    "category": "Music",
+    "isSubscriptionBased": true,
+    "logoUrl": "https://example.com/images/apps/spotify.png",
+    "releaseYear": 2008,
+    "developer": "Spotify AB"
+  },
+  {
+    "id": "APP-002",
+    "name": "Notion",
+    "category": "Productivity",
+    "isSubscriptionBased": true,
+    "logoUrl": "https://example.com/images/apps/notion.png",
+    "releaseYear": 2016,
+    "developer": "Notion Labs"
+  },
+  {
+    "id": "APP-003",
+    "name": "Duolingo",
+    "category": "Education",
+    "isSubscriptionBased": false,
+    "logoUrl": "https://example.com/images/apps/duolingo.png",
+    "releaseYear": 2012,
+    "developer": "Duolingo Inc."
+  },
+  {
+    "id": "APP-004",
+    "name": "Strava",
+    "category": "Fitness",
+    "isSubscriptionBased": true,
+    "logoUrl": "https://example.com/images/apps/strava.png",
+    "releaseYear": 2009,
+    "developer": "Strava Inc."
+  },
+  {
+    "id": "APP-005",
+    "name": "Netflix",
+    "category": "Entertainment",
+    "isSubscriptionBased": true,
+    "logoUrl": "https://example.com/images/apps/netflix.png",
+    "releaseYear": 2007,
+    "developer": "Netflix Inc."
+  }
+]

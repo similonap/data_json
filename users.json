@@ -1,0 +1,202 @@
+[
+  {
+    "id": "USR-001",
+    "name": "Liam Vermeulen",
+    "description": "A backend developer with a strong interest in scalable systems and clean API design.",
+    "age": 29,
+    "isActive": true,
+    "birthDate": "1996-02-14",
+    "imageUrl": "https://example.com/images/users/liam-vermeulen.jpg",
+    "role": "developer",
+    "hobbies": ["coding", "cycling", "podcasts"],
+    "favoriteApp": {
+      "id": "APP-002",
+      "name": "Notion",
+      "category": "Productivity",
+      "isSubscriptionBased": true,
+      "logoUrl": "https://example.com/images/apps/notion.png",
+      "releaseYear": 2016,
+      "developer": "Notion Labs"
+    }
+  },
+  {
+    "id": "USR-002",
+    "name": "Emma Janssens",
+    "description": "Digital marketing specialist focusing on social media analytics and content strategy.",
+    "age": 34,
+    "isActive": true,
+    "birthDate": "1991-08-03",
+    "imageUrl": "https://example.com/images/users/emma-janssens.jpg",
+    "role": "marketer",
+    "hobbies": ["photography", "travel", "blogging"],
+    "favoriteApp": {
+      "id": "APP-001",
+      "name": "Spotify",
+      "category": "Music",
+      "isSubscriptionBased": true,
+      "logoUrl": "https://example.com/images/apps/spotify.png",
+      "releaseYear": 2008,
+      "developer": "Spotify AB"
+    }
+  },
+  {
+    "id": "USR-003",
+    "name": "Noah Peeters",
+    "description": "Computer science student passionate about AI and language learning technologies.",
+    "age": 21,
+    "isActive": true,
+    "birthDate": "2003-11-19",
+    "imageUrl": "https://example.com/images/users/noah-peeters.jpg",
+    "role": "student",
+    "hobbies": ["gaming", "languages", "machine learning"],
+    "favoriteApp": {
+      "id": "APP-003",
+      "name": "Duolingo",
+      "category": "Education",
+      "isSubscriptionBased": false,
+      "logoUrl": "https://example.com/images/apps/duolingo.png",
+      "releaseYear": 2012,
+      "developer": "Duolingo Inc."
+    }
+  },
+  {
+    "id": "USR-004",
+    "name": "Sophie Declercq",
+    "description": "UX designer with a focus on accessibility and inclusive design principles.",
+    "age": 27,
+    "isActive": false,
+    "birthDate": "1998-04-27",
+    "imageUrl": "https://example.com/images/users/sophie-declercq.jpg",
+    "role": "designer",
+    "hobbies": ["sketching", "yoga", "reading"],
+    "favoriteApp": {
+      "id": "APP-002",
+      "name": "Notion",
+      "category": "Productivity",
+      "isSubscriptionBased": true,
+      "logoUrl": "https://example.com/images/apps/notion.png",
+      "releaseYear": 2016,
+      "developer": "Notion Labs"
+    }
+  },
+  {
+    "id": "USR-005",
+    "name": "Lucas Martens",
+    "description": "Recreational runner training for half marathons and tracking performance metrics.",
+    "age": 31,
+    "isActive": true,
+    "birthDate": "1993-06-11",
+    "imageUrl": "https://example.com/images/users/lucas-martens.jpg",
+    "role": "athlete",
+    "hobbies": ["running", "nutrition", "wearables"],
+    "favoriteApp": {
+      "id": "APP-004",
+      "name": "Strava",
+      "category": "Fitness",
+      "isSubscriptionBased": true,
+      "logoUrl": "https://example.com/images/apps/strava.png",
+      "releaseYear": 2009,
+      "developer": "Strava Inc."
+    }
+  },
+  {
+    "id": "USR-006",
+    "name": "Mila De Smet",
+    "description": "High school teacher integrating digital tools into everyday classroom practice.",
+    "age": 39,
+    "isActive": true,
+    "birthDate": "1985-01-09",
+    "imageUrl": "https://example.com/images/users/mila-de-smet.jpg",
+    "role": "teacher",
+    "hobbies": ["education tech", "hiking", "note-taking"],
+    "favoriteApp": {
+      "id": "APP-003",
+      "name": "Duolingo",
+      "category": "Education",
+      "isSubscriptionBased": false,
+      "logoUrl": "https://example.com/images/apps/duolingo.png",
+      "releaseYear": 2012,
+      "developer": "Duolingo Inc."
+    }
+  },
+  {
+    "id": "USR-007",
+    "name": "Arne Willems",
+    "description": "Freelance filmmaker editing short documentaries and branded video content.",
+    "age": 36,
+    "isActive": false,
+    "birthDate": "1988-09-30",
+    "imageUrl": "https://example.com/images/users/arne-willems.jpg",
+    "role": "creator",
+    "hobbies": ["filmmaking", "storytelling", "cinema"],
+    "favoriteApp": {
+      "id": "APP-005",
+      "name": "Netflix",
+      "category": "Entertainment",
+      "isSubscriptionBased": true,
+      "logoUrl": "https://example.com/images/apps/netflix.png",
+      "releaseYear": 2007,
+      "developer": "Netflix Inc."
+    }
+  },
+  {
+    "id": "USR-008",
+    "name": "Julie Van Damme",
+    "description": "HR consultant focused on employee wellbeing and digital onboarding.",
+    "age": 41,
+    "isActive": true,
+    "birthDate": "1983-12-05",
+    "imageUrl": "https://example.com/images/users/julie-van-damme.jpg",
+    "role": "consultant",
+    "hobbies": ["coaching", "mindfulness", "journaling"],
+    "favoriteApp": {
+      "id": "APP-002",
+      "name": "Notion",
+      "category": "Productivity",
+      "isSubscriptionBased": true,
+      "logoUrl": "https://example.com/images/apps/notion.png",
+      "releaseYear": 2016,
+      "developer": "Notion Labs"
+    }
+  },
+  {
+    "id": "USR-009",
+    "name": "Thomas De Wilde",
+    "description": "Music enthusiast collecting vinyl and discovering new indie artists.",
+    "age": 26,
+    "isActive": true,
+    "birthDate": "1999-03-18",
+    "imageUrl": "https://example.com/images/users/thomas-de-wilde.jpg",
+    "role": "listener",
+    "hobbies": ["vinyl collecting", "concerts", "music reviews"],
+    "favoriteApp": {
+      "id": "APP-001",
+      "name": "Spotify",
+      "category": "Music",
+      "isSubscriptionBased": true,
+      "logoUrl": "https://example.com/images/apps/spotify.png",
+      "releaseYear": 2008,
+      "developer": "Spotify AB"
+    }
+  },
+  {
+    "id": "USR-010",
+    "name": "Hanne Vos",
+    "description": "Remote worker balancing freelance projects with continuous self-learning.",
+    "age": 33,
+    "isActive": true,
+    "birthDate": "1991-10-21",
+    "imageUrl": "https://example.com/images/users/hanne-vos.jpg",
+    "role": "freelancer",
+    "hobbies": ["online courses", "planning", "coffee brewing"],
+    "favoriteApp": {
+      "id": "APP-002",
+      "name": "Notion",
+      "category": "Productivity",
+      "isSubscriptionBased": true,
+      "logoUrl": "https://example.com/images/apps/notion.png",
+      "releaseYear": 2016,
+      "developer": "Notion Labs"
+    }
+  }
+]
